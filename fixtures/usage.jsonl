@@ -1,0 +1,2 @@
+{"object":"response","status":"completed","id":"demo-1","model":"fictional","created_at":1782864000,"usage":{"input_tokens":1000,"input_tokens_details":{"cached_tokens":200},"output_tokens":100}}
+{"id":"demo-2","timestamp":"2026-07-02T00:00:00.000Z","model":"unpriced","input":42,"cached":0,"output":12}

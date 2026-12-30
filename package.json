@@ -1,0 +1,28 @@
+{
+  "name": "tokenguard-mcp",
+  "version": "0.1.0",
+  "description": "Check context budgets and reconcile imported token usage offline",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "bin": {
+    "tokenguard": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "fixtures",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test test/*.test.js",
+    "demo": "node dist/cli.js demo",
+    "benchmark": "node test/bench.js"
+  },
+  "devDependencies": {
+    "@types/node": "22.17.1",
+    "typescript": "5.9.2"
+  }
+}
